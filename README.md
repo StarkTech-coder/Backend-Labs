@@ -1,2 +1,1 @@
-# Nexus-AI-Production
-Next-gen Flutter applications with integrated AI intelligence.
+"Backend engineering labs: HTTP, Go, FastAPI, PostgreSQL, Redis, Docker, and Clean Architecture."
